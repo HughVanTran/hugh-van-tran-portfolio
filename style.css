@@ -1,0 +1,83 @@
+.project-subcard {
+    border-radius: 10px;
+    padding: 1rem;
+}
+
+
+/* background light-grey*/
+
+.bg-custom-light-grey {
+    background-color: #e5e5e5 !important;
+}
+
+
+/* makes the hero section full screen*/
+
+.hero-fullscreen {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+}
+
+
+/* style of the profile pic*/
+
+.profile-img {
+    width: 400px;
+    height: 400px;
+    max-width: 400px;
+    max-height: 400px;
+    box-shadow: 0px 0px 40px rgba(0, 0, 0, 0.9);
+    border: 1px solid #000000;
+}
+
+
+/* is is for centering the titles of each section*/
+
+.new_section {
+    text-align: center;
+}
+
+
+/* size of text for the hero element*/
+
+.hero_name {
+    font-size: 4rem;
+}
+
+
+/* creating the vertical lines that create separation for the sections*/
+
+.custom-border-end {
+    border-right: 2px solid #cccccc !important;
+}
+
+
+/* makes the image bigger when hovered over*/
+
+.img-hover:hover {
+    transform: scale(1.08);
+}
+
+
+/* make a border around a card when hovered over*/
+
+.card-hover:hover {
+    border: 2px solid transparent;
+    border-color: #000000;
+}
+
+
+/* make a border around a list item when hovered over*/
+
+.list-hover:hover {
+    border: 2px solid transparent;
+    border-color: #000000;
+}
+
+
+/* makes the text underline when hovered over, for the education section*/
+
+.tud-link:hover {
+    text-decoration: underline !important;
+}
